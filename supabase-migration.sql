@@ -1,3 +1,4 @@
+-- LEGACY — DO NOT APPLY. Use the timestamped files in supabase/migrations.
 -- ============================================================
 -- Multi-language Migration: TEXT columns → JSONB
 -- Run this in Supabase SQL Editor

@@ -21,29 +21,28 @@ export default function AdminUsers() {
   }, []);
 
   async function fetchUsers() {
-    const { data } = await supabase
-      .from('profiles')
-      .select('*')
-      .order('created_at', { ascending: false });
+    const { data } = await supabase.rpc('blog_admin_list_profiles_v1');
     setUsers(data || []);
     setLoading(false);
   }
 
   async function handleBlock(userId) {
-    await supabase.from('profiles').update({
-      is_blocked: true,
-      blocked_reason: blockReason || 'Blocat de admin',
-      blocked_at: new Date().toISOString(),
-    }).eq('id', userId);
+    await supabase.rpc('blog_admin_set_block_v1', {
+      p_user_id: userId,
+      p_blocked: true,
+      p_reason: blockReason || 'Blocat de admin',
+    });
     setBlockingId(null);
     setBlockReason('');
     fetchUsers();
   }
 
   async function handleUnblock(userId) {
-    await supabase.from('profiles').update({
-      is_blocked: false, blocked_reason: null, blocked_at: null,
-    }).eq('id', userId);
+    await supabase.rpc('blog_admin_set_block_v1', {
+      p_user_id: userId,
+      p_blocked: false,
+      p_reason: null,
+    });
     fetchUsers();
   }
 

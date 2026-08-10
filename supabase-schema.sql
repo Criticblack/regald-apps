@@ -1,3 +1,4 @@
+-- LEGACY — DO NOT APPLY. Use the timestamped files in supabase/migrations.
 -- =============================================
 -- REGALD APPS — Schema Completă
 -- Rulează totul dintr-o dată în Supabase > SQL Editor
