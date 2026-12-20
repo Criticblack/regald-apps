@@ -27,7 +27,8 @@
       <p>Yali Apps publishes The Last Elevator: Block 13 for Android on Google Play
         (<code>com.yali.thelastelevator</code>) and is responsible for the data we handle.
         You can play without creating a game account. Your progress stays on your device.
-        The game connects to Google for privacy choices, ads and purchases.</p>
+        The game connects to Google for privacy choices and ads. Editions with a store
+        also connect to Google Play for purchases.</p>
       <p>The game is intended for players aged 13 and older. If you believe a child
         under 13 has provided us with personal information, please contact us so we
         can investigate and remove any such information we control.</p>
@@ -37,7 +38,7 @@
         theme and settings on your device. It uses your device’s date for the daily challenge.
         Your scores are private to that device. We do not operate an online leaderboard or
         a cloud save service.</p>
-      <p>The game also remembers which levels you started during the Christmas trial and
+      <p>In editions with a store, the game also remembers which levels you started during the Christmas trial and
         whether you earned temporary access to a theme by watching a video.</p>
       <p><strong>To delete your saved data,</strong> clear the game’s storage in Android
         settings or uninstall the app. Starting a new game resets the campaign but keeps
@@ -62,8 +63,8 @@
       <p>The game requests ads from Google AdMob only when the consent service allows
         requests. Ads may load before you see them. An ad may appear between levels.
         You can choose to watch a rewarded video for a checkpoint or a theme.
-        The current Android test build uses Google’s demo ad units. Test ads still
-        involve network requests.</p>
+        Android internal test build 2 disables automatic ad breaks. It uses only Google’s
+        demo ads for optional rewards. Test ads still involve network requests.</p>
       <p>Google’s advertising software collects and shares data to deliver and measure
         ads, analyse performance and prevent fraud. This can include your IP address
         and the approximate location inferred from it, app launches, taps, video views,
@@ -77,6 +78,10 @@
         Google encrypts ad data in transit using TLS.</p>
 
       <h2>Google Play purchases</h2>
+      <p><strong>Android internal test build 2</strong> includes all seven themes free of
+        charge. It has no checkout, uses no Google Play Billing library and does not
+        query your purchase history. The purchase and trial terms for the store edition
+        do not apply to this test build.</p>
       <p>Where purchases are available, Google Play handles payment for optional themes
         and removal of automatic ads. The game asks Google Play for prices and checks
         which items you own. It uses the product ID, purchase status and a purchase
