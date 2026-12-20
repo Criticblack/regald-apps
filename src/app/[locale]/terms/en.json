@@ -1,0 +1,86 @@
+{
+  "language": "Language",
+  "title": "Terms of Use",
+  "effective": "Effective",
+  "scope": "These terms apply to the Android version of {app} offered by Yali Apps on Google Play. Please read them before playing. If you do not agree, please do not use the game.",
+  "contents": "On this page",
+  "licence": [
+    "Using the game",
+    "Yali Apps grants you a personal, non-exclusive licence to install and play the game on your devices. Share results or gameplay clips only when you have the right to do so. If you need a parent or guardian’s permission to use the game or make a purchase, get it first.",
+    "Yali Apps and the respective rights holders retain their rights to the software, artwork, audio and other content. Unless you have permission or the law allows it, do not sell or redistribute the game, extract its assets for reuse or use its branding to suggest our endorsement."
+  ],
+  "fair": [
+    "Fair play",
+    "Do not falsify results, bypass payment or reward checks, or interfere with the game or other players. If you find a problem, please tell us which device and game version you used and what happened."
+  ],
+  "rights": [
+    "Updates and your rights",
+    "You may stop playing and uninstall the game at any time. Removing the app or clearing its data can erase progress stored only on the device. Check your save before changing devices.",
+    "We may update the game and these terms as features or legal requirements change. This page shows the effective date. We will give notice and seek consent when required. Nothing here limits any consumer rights or remedies that the law protects."
+  ],
+  "contact": [
+    "Contact Yali Apps",
+    "For questions about {app}, these terms or your data, email us. Please do not send passwords, verification codes or payment card details."
+  ],
+  "refunds": "Google Play refund options",
+  "apps": {
+    "the-last-elevator": [
+      [
+        "Rides and rewards",
+        "Decide which passengers to let into the elevator. The game uses horror imagery, sudden sounds and flashing effects. You can adjust sound and flashing effects in Settings.",
+        "An ad may appear between levels. When offered, you can restart a failed level for free or watch a video to resume from a checkpoint. A video reward requires an available ad and confirmation from the ad provider."
+      ],
+      [
+        "Themes and purchases",
+        "The Christmas trial covers three different campaign levels. A level counts when you first start it with the theme, even if you lose. Retrying it does not use another trial level. The trial ends without a charge or subscription.",
+        "After the trial you can keep playing in Classic for free, buy the theme or, when available, watch a video for the current level and its retries. That reward ends when you win or switch levels.",
+        "Each theme and the option to remove automatic ads are separate one-time purchases. A theme changes the look of the game. Removing automatic ads still lets you choose videos for rewards.",
+        "Google Play shows the price before you confirm. Pending payments do not unlock an item. Use the same Google Play account to restore purchases. A refund or revocation may remove access to that item. For purchase issues, contact us or use Google Play’s refund process."
+      ]
+    ],
+    "reelhue": [
+      [
+        "Film puzzles and sharing",
+        "Guess films from colour palettes, compare scores or share a duel code. You can play for free without an account, ads or in-app purchases. Check your chosen name and the details in a result before sharing it.",
+        "Film titles and references identify the works in the puzzles. Their use does not imply that a studio or filmmaker sponsors or endorses ReelHue."
+      ],
+      [
+        "Catalogue sources",
+        "ReelHue can check for catalogue updates online. You can change or disable the source in Settings. Use only sources you trust and have permission to access. A custom catalogue may contain errors or become unavailable.",
+        "Your progress and saved films are stored locally. Sharing a score or code does not back up your game."
+      ]
+    ],
+    "sizequest": [
+      [
+        "Sizes and proportions",
+        "Estimate sizes, sort objects and recreate proportions from memory. SizeQuest works offline without an account, ads or in-app purchases.",
+        "The game rounds some measurements, and illustrations may use different scales. Use the clues to solve the puzzle. For a real-world measurement or safety decision, check an appropriate reference or measuring tool."
+      ],
+      [
+        "Sources and illustrations",
+        "Source links let you explore the facts behind an object. External sites may change and have their own terms. Check the original source for the permissions that apply before reusing any material."
+      ]
+    ],
+    "horse-zoom": [
+      [
+        "Picture puzzles",
+        "Position the lenses to match details in each horse picture. Your accuracy determines your score and the stars you earn. You can play offline. Stars track progress in the game and cannot be exchanged for money."
+      ],
+      [
+        "Ads and hints",
+        "An ad may appear between levels. If a video is available, you can choose to watch it for a hint or keep solving the puzzle on your own. The hint requires an internet connection and confirmation that you completed the video. An interrupted or unavailable ad may leave the hint locked."
+      ]
+    ],
+    "typebox": [
+      [
+        "Typing and matches",
+        "Type words to land punches and track your speed and accuracy. You can practise and play the career mode offline. The game includes ads. Words per minute and ratings are game statistics and have no cash value."
+      ],
+      [
+        "Duel and public rankings",
+        "Duel uses an anonymous Firebase profile. Your nickname and duel statistics may appear on the public leaderboard. Choose a nickname that does not identify you, impersonate someone else or harass other players. Use Settings to manage your online profile.",
+        "When a suitable opponent is unavailable, the game may simulate a match locally. Do not use bots or automated typing to manipulate rankings. Accessibility tools are welcome."
+      ]
+    ]
+  }
+}
