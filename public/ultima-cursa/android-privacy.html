@@ -23,12 +23,16 @@
   <main>
     <article id="privacy">
       <h1>Privacy policy</h1>
-      <p>Android · Effective <time datetime="2026-12-20">20 December 2026</time></p>
+      <p>Android · Effective <time datetime="2026-12-24">24 December 2026</time></p>
       <p>Yali Apps publishes The Last Elevator: Block 13 for Android on Google Play
         (<code>com.yali.thelastelevator</code>) and is responsible for the data we handle.
         You can play without creating a game account. Your progress stays on your device.
         The game connects to Google for privacy choices and ads. Editions with a store
         also connect to Google Play for purchases.</p>
+      <p><strong>Closed test 1.0.3 (build 6)</strong> uses only Google test ads.
+        Google Play handles purchases separately. A purchase can cost real money.
+        If you are testing a purchase, confirm only when Google Play identifies it
+        as a test and shows a test payment method.</p>
       <p>The game is intended for players aged 13 and older. If you believe a child
         under 13 has provided us with personal information, please contact us so we
         can investigate and remove any such information we control.</p>
@@ -38,8 +42,14 @@
         theme and settings on your device. It uses your device’s date for the daily challenge.
         Your scores are private to that device. We do not operate an online leaderboard or
         a cloud save service.</p>
-      <p>In editions with a store, the game also remembers which levels you started during the Christmas trial and
-        whether you earned temporary access to a theme by watching a video.</p>
+      <p>In editions with a store, the game also remembers which levels you started during
+        the Christmas trial and whether a video earned you access to a level. In 1.0.3,
+        it saves the week and levels used for the weekly theme trial, your visit streak,
+        rewards, secret floor tickets and the date you last used a free VIP continue.</p>
+      <p>The game uses local records of recent offers, visits, losses and ad breaks to
+        choose which game offers to show and limit how often they appear. In Demo mode,
+        the game copies your preferences into memory and discards Demo progress on exit.
+        Your regular save stays separate.</p>
       <p><strong>To delete your saved data,</strong> clear the game’s storage in Android
         settings or uninstall the app. Starting a new game resets the campaign but keeps
         achievements. We have disabled Android backup for the game, so we cannot recover
@@ -48,9 +58,12 @@
       <h2>Reminders on your device</h2>
       <p>On Android 13 and later, the game asks for notification permission when you first
         open it. You can decline and keep playing. If notifications are enabled, the game
-        stores the reminder text and schedule locally. It schedules a silent reminder
-        every 48 hours while you are away. Returning to the game resets the timer.
-        Android may delay delivery.</p>
+        stores the reminder text and schedule locally.</p>
+      <p>In 1.0.3 the game schedules at most one silent reminder per day at 7 PM local
+        time, starting the day after you play. If Android delays delivery until 9 PM
+        or later, the game skips that evening. Opening the game cancels the pending
+        reminder and clears any reminder already shown. Earlier builds used a
+        48-hour interval.</p>
       <p>A reminder can show your level and stairwell on the lock screen. You can turn
         reminders off in <strong>Android Settings → Apps → The Last Elevator: Block 13 →
         Notifications</strong>.</p>
@@ -61,10 +74,18 @@
         <strong>Settings → Privacy options</strong> in the game to review or withdraw
         consent. Your changes apply to future processing.</p>
       <p>The game requests ads from Google AdMob only when the consent service allows
-        requests. Ads may load before you see them. An ad may appear between levels.
-        You can choose to watch a rewarded video for a checkpoint or a theme.
-        Android internal test build 2 disables automatic ad breaks. It uses only Google’s
-        demo ads for optional rewards. Test ads still involve network requests.</p>
+        requests. Ads may load before you see them. Test ads still use your internet
+        connection. Build 6 has no Google banner ads and excludes Firebase Analytics,
+        Unity Ads, LevelPlay, Liftoff and Mintegral.</p>
+      <p>Starting at level 1 in version 1.0.3, an automatic test ad may appear when you
+        leave the results screen after one or two campaign wins. Both intervals are
+        equally likely. Replays count. Restarting a level, an Endless ride or a Daily
+        Challenge can also show a test ad when the restart button indicates one.</p>
+      <p>You can choose to watch a rewarded video to continue from an eligible checkpoint,
+        unlock a story or play another Christmas level. The game skips automatic ads
+        for two minutes after you finish or close a rewarded video. VIP and Demo mode
+        disable automatic ads. Animated offers for the game’s own themes and bundles
+        are separate from Google ads.</p>
       <p>Google’s advertising software collects and shares data to deliver and measure
         ads, analyse performance and prevent fraud. This can include your IP address
         and the approximate location inferred from it, app launches, taps, video views,
@@ -78,18 +99,24 @@
         Google encrypts ad data in transit using TLS.</p>
 
       <h2>Google Play purchases</h2>
-      <p><strong>Android internal test build 2</strong> includes all seven themes free of
-        charge. It has no checkout, uses no Google Play Billing library and does not
-        query your purchase history. The purchase and trial terms for the store edition
-        do not apply to this test build.</p>
-      <p>Where purchases are available, Google Play handles payment for optional themes
-        and removal of automatic ads. The game asks Google Play for prices and checks
+      <p>Version 1.0.3 supports 17 optional one-time purchases. These include VIP Pass,
+        seven individual themes, seven combinations of VIP with one theme, the bundle
+        of all seven themes and Ultimate Edition with VIP and all seven themes.
+        Availability depends on Google Play and the items you already own.</p>
+      <p>The weekly theme trial covers two different campaign levels. The Christmas trial
+        covers three. Neither trial charges you automatically. Demo mode lets you try
+        all seven themes and VIP benefits without starting a purchase.</p>
+      <p>The game asks Google Play for prices and checks
         which items you own. It uses the product ID, purchase status and a purchase
         token to confirm transactions with Google Play and restore access. We do not
         receive your payment card details.</p>
       <p>Clearing game data leaves your Google Play purchase history intact. Use the
         same Google Play account to restore eligible purchases. A refund or revocation
         may remove access to an item.</p>
+      <p><strong>Earlier internal test build 2</strong> includes all seven themes for free.
+        It has no checkout or Google Play Billing library and does not query purchase
+        history. It disables automatic ads and uses Google test videos only for
+        optional rewards.</p>
 
       <h2>Support and retention</h2>
       <p>If you email us, we use your address and the details you send to answer your
