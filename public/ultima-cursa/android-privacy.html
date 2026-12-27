@@ -9,6 +9,8 @@
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
   <link rel="canonical" href="https://regald.tech/ultima-cursa/android-privacy.html">
+  <link rel="alternate" hreflang="en" href="https://regald.tech/ultima-cursa/android-privacy.html">
+  <link rel="alternate" hreflang="ro" href="https://regald.tech/ultima-cursa/android-privacy-ro.html">
   <link rel="stylesheet" href="style.css">
 </head>
 <body id="top">
@@ -18,19 +20,23 @@
       <a href="#privacy" aria-current="page">Android privacy</a>
       <a href="/en/terms/the-last-elevator">Terms of use</a>
       <a href="#contact">Contact</a>
+      <a class="language" href="android-privacy-ro.html" lang="ro" hreflang="ro">Română</a>
     </nav>
   </header>
   <main>
     <article id="privacy">
       <h1>Privacy policy</h1>
-      <p>Android · Effective <time datetime="2026-12-24">24 December 2026</time></p>
+      <p>Android · Updated <time datetime="2026-12-27">27 December 2026</time></p>
       <p>Yali Apps publishes The Last Elevator: Block 13 for Android on Google Play
         (<code>com.yali.thelastelevator</code>) and is responsible for the data we handle.
         You can play without creating a game account. Your progress stays on your device.
         The game connects to Google for privacy choices and ads. Editions with a store
         also connect to Google Play for purchases.</p>
-      <p><strong>Closed test 1.0.3 (build 6)</strong> uses only Google test ads.
-        Google Play handles purchases separately. A purchase can cost real money.
+      <p><strong>Closed test 1.0.3 (build 6)</strong> uses only Google test ads. This
+        build does not include Firebase Analytics, so the game sends no events to
+        Firebase and has no “Share game stats” switch. Google AdMob measures ad
+        activity separately and may process data even for test ads.</p>
+      <p>Google Play handles purchases separately. A purchase can cost real money.
         If you are testing a purchase, confirm only when Google Play identifies it
         as a test and shows a test payment method.</p>
       <p>The game is intended for players aged 13 and older. If you believe a child
@@ -75,8 +81,8 @@
         consent. Your changes apply to future processing.</p>
       <p>The game requests ads from Google AdMob only when the consent service allows
         requests. Ads may load before you see them. Test ads still use your internet
-        connection. Build 6 has no Google banner ads and excludes Firebase Analytics,
-        Unity Ads, LevelPlay, Liftoff and Mintegral.</p>
+        connection. Build 6 has no Google banner ads and excludes Unity Ads,
+        LevelPlay, Liftoff and Mintegral.</p>
       <p>Starting at level 1 in version 1.0.3, an automatic test ad may appear when you
         leave the results screen after one or two campaign wins. Both intervals are
         equally likely. Replays count. Restarting a level, an Endless ride or a Daily
@@ -87,15 +93,15 @@
         disable automatic ads. Animated offers for the game’s own themes and bundles
         are separate from Google ads.</p>
       <p>Google’s advertising software collects and shares data to deliver and measure
-        ads, analyse performance and prevent fraud. This can include your IP address
+        ads, analyse performance, protect the service and prevent fraud. This can
+        include your IP address
         and the approximate location inferred from it, app launches, taps, video views,
         ad impressions, crash logs and diagnostics such as launch time and freezes.
         Google may also process device and app identifiers such as the app set ID and,
         where applicable, identifiers associated with signed-in accounts.</p>
       <p>We request non-personalised ads and disable Google’s publisher first-party ID.
         The game does not request Android location permissions or the Android advertising
-        ID permission. The current build excludes access to the Android advertising ID.
-        Other identifiers and technical data can still be processed as described above.
+        ID permission. Other identifiers and technical data can still be processed as described above.
         Google encrypts ad data in transit using TLS.</p>
 
       <h2>Google Play purchases</h2>
@@ -106,9 +112,10 @@
       <p>The weekly theme trial covers two different campaign levels. The Christmas trial
         covers three. Neither trial charges you automatically. Demo mode lets you try
         all seven themes and VIP benefits without starting a purchase.</p>
-      <p>The game asks Google Play for prices and checks
-        which items you own. It uses the product ID, purchase status and a purchase
-        token to confirm transactions with Google Play and restore access. We do not
+      <p>You can play without buying anything. The game asks Google Play for prices
+        and checks which items you own. It uses your purchase history to unlock and
+        restore paid features. To confirm a transaction with Google Play, the game
+        uses the product ID, purchase status and a purchase token. We do not
         receive your payment card details.</p>
       <p>Clearing game data leaves your Google Play purchase history intact. Use the
         same Google Play account to restore eligible purchases. A refund or revocation
@@ -136,7 +143,9 @@
       <p>Depending on where you live, you may request access, correction, deletion or a
         copy of your data, ask us to restrict its use or object to processing. You can
         also contact your local data protection authority. For data we manage, email
-        Yali Apps using the contact below.</p>
+        Yali Apps using the contact below. Clearing the game’s storage only deletes
+        local data. For data Google manages separately, see the Google account
+        controls and deletion information below.</p>
     </article>
 
     <section class="partners" aria-labelledby="google">
