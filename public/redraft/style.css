@@ -1,0 +1,31 @@
+:root{--ink:#252721;--blue:#173f96;--paper:#f5f3e9;--rule:#c8c4b8;font:17px/1.64 system-ui,sans-serif;background:var(--paper);color:var(--ink)}
+body{max-width:960px;padding:0 30px;margin:auto}
+*{box-sizing:border-box}
+a{color:var(--blue);font-weight:630;text-underline-offset:4px;overflow-wrap:anywhere}
+a:hover,summary:hover{color:#981723}
+header,nav,footer,.brand,.opening{display:flex;gap:20px;align-items:center;justify-content:space-between}
+header,footer{padding:20px 0;font-size:.86rem;flex-wrap:wrap}
+header{border-bottom:1px solid var(--rule)}
+nav{flex-wrap:wrap;gap:10px 20px}
+.brand{font:bold 1.6rem Georgia,serif;letter-spacing:-.03em;color:var(--ink);gap:11px;text-decoration:none}
+.brand img{border-radius:10px}
+nav a[aria-current]{color:var(--ink);text-decoration:none}
+h1,h2{font-family:Georgia,serif;letter-spacing:-.04em;line-height:1.08}
+h1{overflow-wrap:anywhere;font-size:clamp(2rem,6.8vw,4.6rem);margin:.65rem 0 1.25rem}
+h2{font-size:1.7rem;margin:2.2rem 0 .6rem}
+.opening{padding:50px 0;min-height:300px;overflow:hidden}
+.opening>div{min-width:0;overflow-wrap:anywhere}
+.opening p{max-width:570px}
+.policy{border-bottom:1px solid var(--rule)}
+small{font:bold .78rem/1.4 Menlo,monospace;color:#9b2025;text-transform:uppercase;letter-spacing:.035em}
+.shot{transform:rotate(6deg);height:324px;width:auto;box-shadow:0 7px 14px #31220944;margin-right:6%;border:6px solid #fffcf6}
+.button{display:inline-block;margin:10px 0;color:white;background:var(--blue);padding:10px 17px;text-decoration:none;border-radius:5px}
+.button:hover{color:white;background:#12337b}
+details{border-top:1px solid var(--rule)}
+summary{cursor:pointer;font-size:1.05rem;font-weight:650;padding:17px 0}
+details p{margin:0 0 24px}
+p,article{max-width:740px}
+#contact{padding:24px 30px 10px;background:#e1e8f2;border-left:3px solid var(--blue);margin:48px 0}
+#contact h2{margin-top:0}
+footer{border-top:1px solid var(--rule);padding-bottom:40px}
+@media(max-width:620px){body{padding-inline:18px}.opening{padding:35px 0}.cover{display:block}.shot{display:none}header{gap:14px}nav{font-size:.82rem;justify-content:start}#contact{padding-inline:18px}footer{gap:12px}footer span{width:100%}}

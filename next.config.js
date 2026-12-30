@@ -2,13 +2,15 @@ const withNextIntl = require('next-intl/plugin')();
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  // next-intl localizes /ultima-cursa first. Redirect to keep the static pages' relative links valid.
+  // next-intl localizes bare game URLs before the static pages are served.
   async redirects() {
-    return ['en', 'ro', 'ru'].map((locale) => ({
-      source: `/${locale}/ultima-cursa`,
-      destination: locale === 'ro' ? '/ultima-cursa/index-ro.html' : '/ultima-cursa/index.html',
-      permanent: false,
-    }));
+    return ['ultima-cursa', 'redraft'].flatMap((game) =>
+      ['en', 'ro', 'ru'].map((locale) => ({
+        source: `/${locale}/${game}`,
+        destination: `/${game}/${locale === 'ro' ? 'index-ro.html' : 'index.html'}`,
+        permanent: false,
+      }))
+    );
   },
   images: {
     remotePatterns: [
